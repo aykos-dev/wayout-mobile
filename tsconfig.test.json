@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist-test",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "jsx": "react-native",
+    "types": ["node"],
+    "noEmit": false,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false
+  },
+  "include": ["src/lib/tour-utils.ts", "src/data/mock-tours.ts", "src/api/**/*.ts", "src/types.ts"]
+}

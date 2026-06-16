@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Outway",
+    "slug": "outway",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "outway",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "jsEngine": "hermes",
+    "icon": "./assets/app-icon.png",
+    "splash": {
+      "backgroundColor": "#f6fbf7"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "uz.booktrip.app"
+    },
+    "android": {
+      "package": "uz.booktrip.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app-icon.png",
+        "backgroundColor": "#f6fbf7"
+      }
+    },
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "apiBaseUrl": "http://localhost:3000/v1"
+    },
+    "plugins": [
+      "expo-localization",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Outway uses your photos to attach images to tour reviews.",
+          "cameraPermission": "Outway uses your camera to attach photos to tour reviews."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#20B26B"
+        }
+      ]
+    ]
+  }
+}
